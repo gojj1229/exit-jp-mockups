@@ -1,0 +1,47 @@
+/* ============================================================
+   Exit_sys 화면 목업 v1 — 디자인 토큰 (mid-fi 중립 톤)
+   ★ 디자이너 교체 지점: 이 파일의 변수만 바꾸면 전 화면 비주얼이 일괄 변경됩니다.
+   현재 값 = 구조 확인용 중립 톤(흑백+회색+절제된 1색). 색·폰트·간격은 디자이너 영역.
+   참고 방향(강제 아님): D-78 Apple — Action Blue #0066CC.
+   ============================================================ */
+:root {
+  /* --- 색: 중립 (디자이너가 브랜드 팔레트로 교체) --- */
+  --ink:        #1B1F24;   /* 본문 텍스트 */
+  --ink-2:      #4B5563;   /* 보조 텍스트 */
+  --muted:      #8A929E;   /* 약한 텍스트/플레이스홀더 */
+  --line:       #E6E8EC;   /* 경계선 */
+  --line-2:     #D5D9DF;   /* 진한 경계선 */
+  --bg:         #FFFFFF;   /* 기본 배경 */
+  --surface:    #F6F7F9;   /* 카드/섹션 배경 */
+  --surface-2:  #EEF0F3;   /* 더 진한 면 */
+
+  --accent:     #2563EB;   /* 포인트 1색 (절제) — 디자이너 교체. D-78=#0066CC */
+  --accent-ink: #FFFFFF;   /* 포인트 위 글자 */
+  --accent-sb:  #F0F5FF;   /* 포인트 연한 배경 */
+
+  --ok:         #15803D;   --ok-bg:   #ECFDF3;
+  --warn:       #B45309;   --warn-bg: #FFF7ED;
+  --danger:     #B42318;   --danger-bg:#FEF3F2;
+
+  /* 분류 배지 */
+  --jp:         #1D4ED8;   --jp-bg:   #EFF4FF;   /* 일본 한정 */
+  --p2:         #64748B;   --p2-bg:   #F1F5F9;   /* Phase2(한국) */
+  --prov:       #C2410C;   --prov-bg: #FFF4ED;   /* provisional */
+
+  /* --- 타이포 (디자이너가 브랜드 폰트로 교체) --- */
+  --font: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+          "Noto Sans JP", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+  --fs-xs: 11px;  --fs-sm: 12px;  --fs-base: 13px;  --fs-md: 15px;
+  --fs-lg: 18px;  --fs-xl: 22px;  --fs-2xl: 27px;
+  --fw-reg: 400;  --fw-med: 600;  --fw-bold: 700;  --fw-black: 800;
+
+  /* --- 간격 / 모양 --- */
+  --sp-1: 4px;  --sp-2: 8px;  --sp-3: 12px;  --sp-4: 16px;  --sp-5: 22px;  --sp-6: 32px;
+  --r-sm: 6px;  --r-md: 10px;  --r-lg: 14px;  --r-full: 999px;
+  --shadow-sm: 0 1px 2px rgba(16,24,40,.06);
+  --shadow-md: 0 6px 20px rgba(16,24,40,.10);
+
+  /* 프레임 */
+  --mobile-w: 375px;
+  --desktop-w: 1180px;
+}
