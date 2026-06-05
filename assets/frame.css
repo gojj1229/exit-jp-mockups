@@ -181,3 +181,13 @@ body {
 .stat .l { font-size: var(--fs-xs); color: var(--muted); margin-top: 2px; }
 .row-flex { display: flex; gap: 10px; align-items: center; }
 .mt-a { margin-top: auto; } .w-full { width: 100%; }
+
+/* ---- 한/일 언어 토글 (파트너 공유용 · 세션35) ---- */
+.lang-toggle { position: fixed; top: 14px; right: 16px; z-index: 200; display: flex;
+  background: var(--bg); border: 1px solid var(--line-2); border-radius: var(--r-full);
+  overflow: hidden; box-shadow: var(--shadow-md); }
+.lang-toggle button { border: 0; background: transparent; padding: 7px 13px; font-family: var(--font);
+  font-size: var(--fs-sm); font-weight: var(--fw-bold); color: var(--muted); cursor: pointer; }
+.lang-toggle button.on { background: var(--accent); color: var(--accent-ink); }
+body.lang-ja [data-lang="ko"] { display: none !important; }
+body.lang-ko [data-lang="ja"] { display: none !important; }
